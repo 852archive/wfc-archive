@@ -1,0 +1,417 @@
+[
+ {
+  "facet": "source",
+  "code": "citizen_individual",
+  "label_zh": "民間・個人",
+  "label_en": "Individuals",
+  "scope_note": "An individual acting in a personal capacity — named, pseudonymous, partially identified or anonymous; whether or not connected to Tai Po. 以個人身份行動嘅一個人（具名、化名、部分自表或匿名，不論是否與大埔有關）。Registry records only self-disclosed identities/handles; third-party identifications are never transcribed.",
+  "id_prefix": "IND"
+ },
+ {
+  "facet": "source",
+  "code": "citizen_group",
+  "label_zh": "民間・社群",
+  "label_en": "Community groups",
+  "scope_note": "Informal collectives without institutional form: volunteer teams, memorial-page groups, student support crews, and emergent collective phenomena such as hashtag ecosystems and crowdsourced sheets. 未具機構形態嘅非正式集體：義工班底、悼念專頁團隊、學生支援站，以及 hashtag 生態、眾包表格等集體湧現現象。",
+  "id_prefix": "GRP"
+ },
+ {
+  "facet": "source",
+  "code": "estate",
+  "label_zh": "屋苑管治及承辦公司",
+  "label_en": "Estate governance & contracted firms",
+  "scope_note": "All parties who govern the estate or were commissioned for its works: the Incorporated Owners, court-appointed administrator, property-management companies, consultant firms, main contractors, fire-services contractors and other commissioned companies. 屋苑管治及承辦各方：業主立案法團、委任管理人、物業管理公司、顧問公司、承建商、消防工程承辦商及其他受聘公司。Merged 2026-08-19 from estate + company_technical (curator decision).",
+  "id_prefix": "EST"
+ },
+ {
+  "facet": "source",
+  "code": "public_authority",
+  "label_zh": "公共機關",
+  "label_en": "Public authority",
+  "scope_note": "Government bureaux and departments, statutory bodies, independent commissions and courts.",
+  "id_prefix": "GOV"
+ },
+ {
+  "facet": "source",
+  "code": "media",
+  "label_zh": "新聞及傳媒",
+  "label_en": "Journalism and media",
+  "scope_note": "News organisations and media outlets publishing reporting, features, investigations or documentaries.",
+  "id_prefix": "MED"
+ },
+ {
+  "facet": "source",
+  "code": "civil_society",
+  "label_zh": "專業團體",
+  "label_en": "Professional and organised bodies",
+  "scope_note": "Named, structured non-state organisations: NGOs, community organisations, professional associations, unions and advocacy groups. 有名有形嘅組織：NGO、社區組織、專業公會、工會及倡議團體。Currently 1 record (WFC-010 Pro Bono HK); retained — professional bodies mostly appear in the civic-action layer as actors, and more source records are expected (Law Society helpline pages, HKBU Fact Check, Red Cross/UNICEF programme pages are candidates). Code remains civil_society.",
+  "id_prefix": "CIV"
+ },
+ {
+  "facet": "source",
+  "code": "research",
+  "label_zh": "學術及研究",
+  "label_en": "Academic and research",
+  "scope_note": "Universities, research centres and individual scholars producing formal research outputs or curated datasets.",
+  "id_prefix": "ACA"
+ },
+ {
+  "facet": "source",
+  "code": "reference_preservation",
+  "label_zh": "參考及保存機構",
+  "label_en": "Reference and preservation institution",
+  "scope_note": "Libraries, archives, web-archiving services and open reference infrastructure custodians.",
+  "id_prefix": "REF"
+ },
+ {
+  "facet": "source",
+  "code": "unknown_collective",
+  "label_zh": "未明或集體維護",
+  "label_en": "Unknown or collectively maintained",
+  "scope_note": "Last resort: use only where no single accountable individual, group or organisation is named in the resource, its about pages or external coverage.",
+  "id_prefix": "UNK"
+ },
+ {
+  "facet": "type",
+  "code": "archives_collections",
+  "label_zh": "檔案及集藏",
+  "label_en": "Archives and collections",
+  "scope_note": "Preserved records or curated sets of materials; includes repositories, web archives and mirrors whose core function is custodial."
+ },
+ {
+  "facet": "type",
+  "code": "databases",
+  "label_zh": "資料庫",
+  "label_en": "Databases",
+  "scope_note": "Structured data intended for search, query, comparison or reuse."
+ },
+ {
+  "facet": "type",
+  "code": "registries_directories",
+  "label_zh": "名錄及目錄",
+  "label_en": "Registries and directories",
+  "scope_note": "Maintained lists of persons, cases, resources or links; navigation and overview are the main functions."
+ },
+ {
+  "facet": "type",
+  "code": "maps",
+  "label_zh": "地圖",
+  "label_en": "Maps",
+  "scope_note": "Geographic, spatial or place-based resources, including interactive maps and static cartography."
+ },
+ {
+  "facet": "type",
+  "code": "open_reference",
+  "label_zh": "開放百科及參考資料",
+  "label_en": "Open reference works",
+  "scope_note": "Background explanation or stable reference material rather than reporting outlets."
+ },
+ {
+  "facet": "type",
+  "code": "images_audiovisual",
+  "label_zh": "圖像、相片及影音資源",
+  "label_en": "Images, photographs and audiovisual resources",
+  "scope_note": "Photo collections, standalone documentaries, video series, recorded sound and podcasts where the media object itself is the main draw."
+ },
+ {
+  "facet": "type",
+  "code": "academic_publications",
+  "label_zh": "學術出版物",
+  "label_en": "Academic publications",
+  "scope_note": "Journal articles, preprints, theses and other formal scholarly publications."
+ },
+ {
+  "facet": "type",
+  "code": "official_publications",
+  "label_zh": "官方出版物",
+  "label_en": "Official publications",
+  "scope_note": "Government or statutory reports, notices, submissions, hearing transcripts, legal frameworks and press statements."
+ },
+ {
+  "facet": "type",
+  "code": "statistics_datasets",
+  "label_zh": "統計及數據集",
+  "label_en": "Statistics and datasets",
+  "scope_note": "Downloadable data, statistical tables, chart-led analyses and structured datasets."
+ },
+ {
+  "facet": "type",
+  "code": "news_journalism",
+  "label_zh": "新聞報道",
+  "label_en": "News and journalism",
+  "scope_note": "News reports, features, investigations and media topic pages whose purpose is reporting and analysis in a news cycle."
+ },
+ {
+  "facet": "type",
+  "code": "software_code",
+  "label_zh": "軟件及程式碼",
+  "label_en": "Software and code",
+  "scope_note": "Source code, tools, back-end services, re-implementations and application packages."
+ },
+ {
+  "facet": "type",
+  "code": "web_comm_services",
+  "label_zh": "網站、工具及通訊服務",
+  "label_en": "Websites, tools and communication services",
+  "scope_note": "General sites, interactive tools, forms, social-media accounts, messaging channels and bots designed for ongoing communication, interaction or service delivery."
+ },
+ {
+  "facet": "topic",
+  "code": "event_chronology",
+  "label_zh": "事件記錄及時間線",
+  "label_en": "Event record & chronology",
+  "scope_note": "大火及其前因後果的時間線、逐日或逐時記述，以及綜合事件紀錄彙編。Timelines, day-by-day or hour-by-hour narratives of the fire, its lead-up and immediate aftermath, and comprehensive event-record compilations."
+ },
+ {
+  "facet": "topic",
+  "code": "emergency_mutual_aid",
+  "label_zh": "緊急應對及互助",
+  "label_en": "Emergency response and mutual aid",
+  "scope_note": "Coordination of supplies, shelter, drivers, medical help and mutual-aid networks."
+ },
+ {
+  "facet": "topic",
+  "code": "care_health_welfare",
+  "label_zh": "照顧、健康及福利",
+  "label_en": "Care, health and welfare",
+  "scope_note": "Psychosocial care, counselling, welfare schemes, legal-aid support and long-term support services."
+ },
+ {
+  "facet": "topic",
+  "code": "people_testimony",
+  "label_zh": "人物、證言及日常經驗",
+  "label_en": "People, testimony and everyday life",
+  "scope_note": "First-person narratives, interviews and accounts of how residents and others experienced the fire and its aftermath."
+ },
+ {
+  "facet": "topic",
+  "code": "memorial_memory",
+  "label_zh": "悼念、哀傷及文化記憶",
+  "label_en": "Memorial, mourning and cultural memory",
+  "scope_note": "Vigils, rituals, memorial installations, creative works and practices of remembrance."
+ },
+ {
+  "facet": "topic",
+  "code": "investigation_evidence",
+  "label_zh": "調查、證據及解釋",
+  "label_en": "Investigation, evidence and explanation",
+  "scope_note": "Evidence compilations, technical analyses, reconstructions and visual investigations explaining mechanisms, causal chains and contributing factors."
+ },
+ {
+  "facet": "topic",
+  "code": "law_accountability",
+  "label_zh": "法律、問責及管治",
+  "label_en": "Law, accountability and governance",
+  "scope_note": "Legal proceedings, inquiries, institutional responses, accountability debates and proposed reforms."
+ },
+ {
+  "facet": "topic",
+  "code": "housing_rebuilding",
+  "label_zh": "房屋、維修及重建",
+  "label_en": "Housing, maintenance and rebuilding",
+  "scope_note": "Relocation and resettlement, buy-back schemes, original-site rebuilding debates, insurance and major-maintenance governance."
+ },
+ {
+  "facet": "topic",
+  "code": "fire_safety",
+  "label_zh": "火災、工程及安全",
+  "label_en": "Fire, engineering and safety",
+  "scope_note": "Fire-engineering, materials, alarms, evacuation, safety regulations and systemic lessons about fire safety."
+ },
+ {
+  "facet": "topic",
+  "code": "info_discourse",
+  "label_zh": "資訊、平台及公共討論",
+  "label_en": "Information, platforms and public discourse",
+  "scope_note": "Social-media mobilisation, information flows, censorship, mis/disinformation, platform design and public debate about the fire."
+ },
+ {
+  "facet": "availability",
+  "code": "available",
+  "label_zh": "可用",
+  "label_en": "Available",
+  "scope_note": "Live and accessible at the recorded URL."
+ },
+ {
+  "facet": "availability",
+  "code": "archived",
+  "label_zh": "已存檔",
+  "label_en": "Archived",
+  "scope_note": "No longer maintained or updating, but content remains accessible (or held in preservation copies)."
+ },
+ {
+  "facet": "availability",
+  "code": "unavailable",
+  "label_zh": "已失效",
+  "label_en": "Unavailable",
+  "scope_note": "Vanished or taken down; preservation copies may exist."
+ },
+ {
+  "facet": "availability",
+  "code": "needs_check",
+  "label_zh": "待檢查",
+  "label_en": "Needs check",
+  "scope_note": "Accessibility not yet confirmed; editor attention required. Record-level badge only — never a public browse filter."
+ },
+ {
+  "facet": "legal_role",
+  "code": "legislation",
+  "label_zh": "立法",
+  "label_en": "Legislation",
+  "scope_note": "Laws, bills and legislative frameworks connected to the fire."
+ },
+ {
+  "facet": "legal_role",
+  "code": "litigation_or_proceedings",
+  "label_zh": "訴訟或程序",
+  "label_en": "Litigation / proceedings",
+  "scope_note": "Prosecutions, court cases and formal legal proceedings."
+ },
+ {
+  "facet": "legal_role",
+  "code": "inquest_or_inquiry",
+  "label_zh": "死因研訊或調查",
+  "label_en": "Inquest / inquiry",
+  "scope_note": "Coroner inquests, commissions and formal inquiries (incl. the Independent Committee)."
+ },
+ {
+  "facet": "legal_role",
+  "code": "regulatory_enforcement",
+  "label_zh": "監管及執法",
+  "label_en": "Regulatory enforcement",
+  "scope_note": "Regulator investigations and enforcement actions (e.g. Competition Commission)."
+ },
+ {
+  "facet": "legal_role",
+  "code": "legal_support",
+  "label_zh": "法律支援",
+  "label_en": "Legal support",
+  "scope_note": "Legal-aid and pro bono support services for affected persons."
+ },
+ {
+  "facet": "record_role",
+  "code": "canonical",
+  "label_zh": "原始記錄",
+  "label_en": "Canonical record",
+  "scope_note": "The primary, original instance of the resource."
+ },
+ {
+  "facet": "record_role",
+  "code": "mirror",
+  "label_zh": "鏡像",
+  "label_en": "Mirror",
+  "scope_note": "A read-only mirror maintained separately from the original."
+ },
+ {
+  "facet": "record_role",
+  "code": "snapshot",
+  "label_zh": "快照",
+  "label_en": "Snapshot",
+  "scope_note": "A point-in-time capture (e.g. WARC/WACZ)."
+ },
+ {
+  "facet": "record_role",
+  "code": "backup",
+  "label_zh": "備份",
+  "label_en": "Backup",
+  "scope_note": "A backup copy of another party's materials."
+ },
+ {
+  "facet": "action_category",
+  "code": "citizen_archive",
+  "label_zh": "檔案",
+  "label_en": "",
+  "scope_note": "檔案 — citizen-built archives/databases (cross-referenced to citizen_archive_registry)."
+ },
+ {
+  "facet": "action_category",
+  "code": "onsite_support",
+  "label_zh": "物資站",
+  "label_en": "",
+  "scope_note": "物資站 — physical relief: supply stations, transport, meals, shelters, blood, animals."
+ },
+ {
+  "facet": "action_category",
+  "code": "specialist_support",
+  "label_zh": "專業支援",
+  "label_en": "",
+  "scope_note": "專業支援 — professional volunteering: legal, medical/psych, TCM, tech, tutoring, funerary."
+ },
+ {
+  "facet": "action_category",
+  "code": "activism",
+  "label_zh": "聯署・問責",
+  "label_en": "",
+  "scope_note": "聯署・問責 — petitions, open letters, document-digging, owners' actions, and their suppression."
+ },
+ {
+  "facet": "action_category",
+  "code": "social_media",
+  "label_zh": "文宣・網上動員",
+  "label_en": "",
+  "scope_note": "文宣・網上動員 — online mobilisation, counter-narratives, crowdfunding, fact-checking."
+ },
+ {
+  "facet": "action_category",
+  "code": "memorialisation",
+  "label_zh": "悼念",
+  "label_en": "",
+  "scope_note": "悼念 — tributes, vigils (HK + diaspora), memorial objects, anniversaries."
+ },
+ {
+  "facet": "action_lifecycle",
+  "code": "completed",
+  "label_zh": "",
+  "label_en": "",
+  "scope_note": "Action concluded (refers to the action, not its success)."
+ },
+ {
+  "facet": "action_lifecycle",
+  "code": "ongoing",
+  "label_zh": "",
+  "label_en": "",
+  "scope_note": "Action still running as of last verification."
+ },
+ {
+  "facet": "action_lifecycle",
+  "code": "recurring",
+  "label_zh": "",
+  "label_en": "",
+  "scope_note": "Repeats on a cycle (anniversaries etc.)."
+ },
+ {
+  "facet": "action_lifecycle",
+  "code": "ceased",
+  "label_zh": "",
+  "label_en": "",
+  "scope_note": "Wound down by its own actors."
+ },
+ {
+  "facet": "action_lifecycle",
+  "code": "suppressed",
+  "label_zh": "",
+  "label_en": "",
+  "scope_note": "Halted by external pressure (takedown, arrest, order, summons)."
+ },
+ {
+  "facet": "action_classification",
+  "code": "citizen",
+  "label_zh": "",
+  "label_en": "",
+  "scope_note": "Citizen/community-initiated."
+ },
+ {
+  "facet": "action_classification",
+  "code": "borderline",
+  "label_zh": "",
+  "label_en": "",
+  "scope_note": "Mixed or ambiguous (corporate philanthropy, NGO-anchored volunteering, public figures)."
+ },
+ {
+  "facet": "action_classification",
+  "code": "institutional",
+  "label_zh": "Formal body (government, professional institute, established NGO, media)",
+  "label_en": "",
+  "scope_note": "Formal body (government, professional institute, established NGO, media) — kept for context."
+ }
+]

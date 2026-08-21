@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "宏福苑民間檔案 Wang Fuk Court Citizen Archive — Source & Civic Action Registry"
+message: "If you use this registry, please cite it as below."
+type: dataset
+version: "v7"
+date-released: "2026-08-21"
+license: CC-BY-4.0
+abstract: >-
+  A registry of citizen-built archives, databases, mutual-aid platforms, memorial sites,
+  official publications, journalism and research documenting the 26 November 2025
+  Wang Fuk Court fire in Tai Po, Hong Kong, and the civic response to it.
+  124 sources and 78 civic actions, each classified by a three-facet controlled
+  vocabulary (source / type / topical focus) with verification notes and availability status.
+keywords:
+  - web archiving
+  - citizen archives
+  - Hong Kong
+  - disaster documentation
+  - community memory
+authors:
+  - name: "宏福苑民間檔案 Wang Fuk Court Citizen Archive"

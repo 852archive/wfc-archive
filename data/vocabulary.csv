@@ -1,0 +1,59 @@
+﻿facet,code,id_prefix,label_zh,label_en,scope_note
+source,citizen_individual,IND,民間・個人,Individuals,"An individual acting in a personal capacity — named, pseudonymous, partially identified or anonymous; whether or not connected to Tai Po. 以個人身份行動嘅一個人（具名、化名、部分自表或匿名，不論是否與大埔有關）。Registry records only self-disclosed identities/handles; third-party identifications are never transcribed."
+source,citizen_group,GRP,民間・社群,Community groups,"Informal collectives without institutional form: volunteer teams, memorial-page groups, student support crews, and emergent collective phenomena such as hashtag ecosystems and crowdsourced sheets. 未具機構形態嘅非正式集體：義工班底、悼念專頁團隊、學生支援站，以及 hashtag 生態、眾包表格等集體湧現現象。"
+source,estate,EST,屋苑管治及承辦公司,Estate governance & contracted firms,"All parties who govern the estate or were commissioned for its works: the Incorporated Owners, court-appointed administrator, property-management companies, consultant firms, main contractors, fire-services contractors and other commissioned companies. 屋苑管治及承辦各方：業主立案法團、委任管理人、物業管理公司、顧問公司、承建商、消防工程承辦商及其他受聘公司。Merged 2026-08-19 from estate + company_technical (curator decision)."
+source,public_authority,GOV,公共機關,Public authority,"Government bureaux and departments, statutory bodies, independent commissions and courts."
+source,media,MED,新聞及傳媒,Journalism and media,"News organisations and media outlets publishing reporting, features, investigations or documentaries."
+source,civil_society,CIV,專業團體,Professional and organised bodies,"Named, structured non-state organisations: NGOs, community organisations, professional associations, unions and advocacy groups. 有名有形嘅組織：NGO、社區組織、專業公會、工會及倡議團體。Currently 1 record (WFC-010 Pro Bono HK); retained — professional bodies mostly appear in the civic-action layer as actors, and more source records are expected (Law Society helpline pages, HKBU Fact Check, Red Cross/UNICEF programme pages are candidates). Code remains civil_society."
+source,research,ACA,學術及研究,Academic and research,"Universities, research centres and individual scholars producing formal research outputs or curated datasets."
+source,reference_preservation,REF,參考及保存機構,Reference and preservation institution,"Libraries, archives, web-archiving services and open reference infrastructure custodians."
+source,unknown_collective,UNK,未明或集體維護,Unknown or collectively maintained,"Last resort: use only where no single accountable individual, group or organisation is named in the resource, its about pages or external coverage."
+type,archives_collections,,檔案及集藏,Archives and collections,"Preserved records or curated sets of materials; includes repositories, web archives and mirrors whose core function is custodial."
+type,databases,,資料庫,Databases,"Structured data intended for search, query, comparison or reuse."
+type,registries_directories,,名錄及目錄,Registries and directories,"Maintained lists of persons, cases, resources or links; navigation and overview are the main functions."
+type,maps,,地圖,Maps,"Geographic, spatial or place-based resources, including interactive maps and static cartography."
+type,open_reference,,開放百科及參考資料,Open reference works,Background explanation or stable reference material rather than reporting outlets.
+type,images_audiovisual,,圖像、相片及影音資源,"Images, photographs and audiovisual resources","Photo collections, standalone documentaries, video series, recorded sound and podcasts where the media object itself is the main draw."
+type,academic_publications,,學術出版物,Academic publications,"Journal articles, preprints, theses and other formal scholarly publications."
+type,official_publications,,官方出版物,Official publications,"Government or statutory reports, notices, submissions, hearing transcripts, legal frameworks and press statements."
+type,statistics_datasets,,統計及數據集,Statistics and datasets,"Downloadable data, statistical tables, chart-led analyses and structured datasets."
+type,news_journalism,,新聞報道,News and journalism,"News reports, features, investigations and media topic pages whose purpose is reporting and analysis in a news cycle."
+type,software_code,,軟件及程式碼,Software and code,"Source code, tools, back-end services, re-implementations and application packages."
+type,web_comm_services,,網站、工具及通訊服務,"Websites, tools and communication services","General sites, interactive tools, forms, social-media accounts, messaging channels and bots designed for ongoing communication, interaction or service delivery."
+topic,event_chronology,,事件記錄及時間線,Event record & chronology,"大火及其前因後果的時間線、逐日或逐時記述，以及綜合事件紀錄彙編。Timelines, day-by-day or hour-by-hour narratives of the fire, its lead-up and immediate aftermath, and comprehensive event-record compilations."
+topic,emergency_mutual_aid,,緊急應對及互助,Emergency response and mutual aid,"Coordination of supplies, shelter, drivers, medical help and mutual-aid networks."
+topic,care_health_welfare,,照顧、健康及福利,"Care, health and welfare","Psychosocial care, counselling, welfare schemes, legal-aid support and long-term support services."
+topic,people_testimony,,人物、證言及日常經驗,"People, testimony and everyday life","First-person narratives, interviews and accounts of how residents and others experienced the fire and its aftermath."
+topic,memorial_memory,,悼念、哀傷及文化記憶,"Memorial, mourning and cultural memory","Vigils, rituals, memorial installations, creative works and practices of remembrance."
+topic,investigation_evidence,,調查、證據及解釋,"Investigation, evidence and explanation","Evidence compilations, technical analyses, reconstructions and visual investigations explaining mechanisms, causal chains and contributing factors."
+topic,law_accountability,,法律、問責及管治,"Law, accountability and governance","Legal proceedings, inquiries, institutional responses, accountability debates and proposed reforms."
+topic,housing_rebuilding,,房屋、維修及重建,"Housing, maintenance and rebuilding","Relocation and resettlement, buy-back schemes, original-site rebuilding debates, insurance and major-maintenance governance."
+topic,fire_safety,,火災、工程及安全,"Fire, engineering and safety","Fire-engineering, materials, alarms, evacuation, safety regulations and systemic lessons about fire safety."
+topic,info_discourse,,資訊、平台及公共討論,"Information, platforms and public discourse","Social-media mobilisation, information flows, censorship, mis/disinformation, platform design and public debate about the fire."
+availability,available,,可用,Available,Live and accessible at the recorded URL.
+availability,archived,,已存檔,Archived,"No longer maintained or updating, but content remains accessible (or held in preservation copies)."
+availability,unavailable,,已失效,Unavailable,Vanished or taken down; preservation copies may exist.
+availability,needs_check,,待檢查,Needs check,Accessibility not yet confirmed; editor attention required. Record-level badge only — never a public browse filter.
+legal_role,legislation,,立法,Legislation,"Laws, bills and legislative frameworks connected to the fire."
+legal_role,litigation_or_proceedings,,訴訟或程序,Litigation / proceedings,"Prosecutions, court cases and formal legal proceedings."
+legal_role,inquest_or_inquiry,,死因研訊或調查,Inquest / inquiry,"Coroner inquests, commissions and formal inquiries (incl. the Independent Committee)."
+legal_role,regulatory_enforcement,,監管及執法,Regulatory enforcement,Regulator investigations and enforcement actions (e.g. Competition Commission).
+legal_role,legal_support,,法律支援,Legal support,Legal-aid and pro bono support services for affected persons.
+record_role,canonical,,原始記錄,Canonical record,"The primary, original instance of the resource."
+record_role,mirror,,鏡像,Mirror,A read-only mirror maintained separately from the original.
+record_role,snapshot,,快照,Snapshot,A point-in-time capture (e.g. WARC/WACZ).
+record_role,backup,,備份,Backup,A backup copy of another party's materials.
+action_category,citizen_archive,,檔案,,檔案 — citizen-built archives/databases (cross-referenced to citizen_archive_registry).
+action_category,onsite_support,,物資站,,"物資站 — physical relief: supply stations, transport, meals, shelters, blood, animals."
+action_category,specialist_support,,專業支援,,"專業支援 — professional volunteering: legal, medical/psych, TCM, tech, tutoring, funerary."
+action_category,activism,,聯署・問責,,"聯署・問責 — petitions, open letters, document-digging, owners' actions, and their suppression."
+action_category,social_media,,文宣・網上動員,,"文宣・網上動員 — online mobilisation, counter-narratives, crowdfunding, fact-checking."
+action_category,memorialisation,,悼念,,"悼念 — tributes, vigils (HK + diaspora), memorial objects, anniversaries."
+action_lifecycle,completed,,,,"Action concluded (refers to the action, not its success)."
+action_lifecycle,ongoing,,,,Action still running as of last verification.
+action_lifecycle,recurring,,,,Repeats on a cycle (anniversaries etc.).
+action_lifecycle,ceased,,,,Wound down by its own actors.
+action_lifecycle,suppressed,,,,"Halted by external pressure (takedown, arrest, order, summons)."
+action_classification,citizen,,,,Citizen/community-initiated.
+action_classification,borderline,,,,"Mixed or ambiguous (corporate philanthropy, NGO-anchored volunteering, public figures)."
+action_classification,institutional,,"Formal body (government, professional institute, established NGO, media)",,"Formal body (government, professional institute, established NGO, media) — kept for context."
